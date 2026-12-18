@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+
+# Logs and local tooling
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+# CodeZero local metadata
+.code0/
